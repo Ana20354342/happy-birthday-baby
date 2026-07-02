@@ -1,0 +1,497 @@
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:#f6d8c9;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   BOOK CONTAINER
+========================================== */
+
+.book-container{
+
+    width:100vw;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+   BOOK
+========================================== */
+
+#book{
+
+    width:900px;
+
+    height:650px;
+
+}
+
+/* ==========================================
+   PAGE
+========================================== */
+
+.page{
+
+    background:white;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================
+   PAPER
+========================================== */
+
+.paper{
+
+    width:100%;
+
+    height:100%;
+
+    padding:60px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+   COVER
+========================================== */
+
+.cover{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:#b86b77;
+
+    color:white;
+
+}
+
+.cover h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.cover h2{
+
+    font-weight:300;
+
+    margin-bottom:20px;
+
+}
+
+.cover p{
+
+    width:70%;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    margin-top:25px;
+
+    background:#ff8eb2;
+
+    color:white;
+
+    font-size:17px;
+
+}
+
+button:hover{
+
+    opacity:.9;
+
+}
+/* ==========================================
+   LETTER
+========================================== */
+
+.letter{
+
+    font-size:22px;
+
+    line-height:2;
+
+    white-space:pre-line;
+
+    text-align:center;
+
+}
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+.paper h1{
+
+    margin-bottom:25px;
+
+}
+
+.paper h2{
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================================
+   POLAROID
+========================================== */
+
+.polaroid{
+
+    width:300px;
+
+    background:white;
+
+    padding:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+}
+
+.polaroid img{
+
+    width:100%;
+
+    height:330px;
+
+    object-fit:cover;
+
+}
+
+.polaroid span{
+
+    display:block;
+
+    margin-top:12px;
+
+    text-align:center;
+
+}
+
+.rotate-left{
+
+    transform:rotate(-5deg);
+
+}
+
+.rotate-right{
+
+    transform:rotate(5deg);
+
+}
+/* ==========================================
+   CAPTION
+========================================== */
+
+.caption{
+
+    margin-top:30px;
+
+    width:80%;
+
+    text-align:center;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   LOVE LIST
+========================================== */
+
+.love-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    font-size:24px;
+
+}
+
+/* ==========================================
+   VIDEO
+========================================== */
+
+.video-wrapper{
+
+    width:80%;
+
+}
+
+.video-wrapper video{
+
+    width:100%;
+
+    border-radius:15px;
+
+}/* ==========================================
+   CONTROLS
+========================================== */
+
+.controls{
+
+    position:fixed;
+
+    bottom:20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    gap:20px;
+
+    z-index:9999;
+
+}
+
+.controls button{
+
+    background:#e91e63;
+
+    color:white;
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.controls button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+#floating-hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.heart{
+
+    position:absolute;
+
+    bottom:-50px;
+
+    animation:heartFloat linear forwards;
+
+    color:#ff4d88;
+
+}
+
+@keyframes heartFloat{
+
+    from{
+
+        transform:
+        translateY(0)
+        rotate(0deg);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+        translateY(-120vh)
+        rotate(360deg);
+
+        opacity:0;
+
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media(max-width:900px){
+
+#book {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  gap: 40px;
+  padding: 30px;
+
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+
+.paper{
+
+padding:25px;
+
+}
+
+.cover h1{
+
+font-size:35px;
+
+}
+
+.paper h1{
+
+font-size:32px;
+
+}
+
+.letter{
+
+font-size:18px;
+
+}
+
+.polaroid{
+
+width:220px;
+
+}
+
+.polaroid img{
+
+height:250px;
+
+}
+
+.video-wrapper{
+
+width:100%;
+
+}
+
+}
+
+/* ==========================================
+   PAGE BACKGROUND
+========================================== */
+
+.page{
+
+    background:#fffef8;
+
+}
+
+/* ==========================================
+   IMAGES
+========================================== */
+
+img{
+
+    user-select:none;
+
+    -webkit-user-drag:none;
+
+}
+
+/* ==========================================
+   VIDEO
+========================================== */
+
+video{
+
+    display:block;
+
+}
+
+/* ==========================================
+   SMOOTH TEXT
+========================================== */
+
+body{
+
+    -webkit-font-smoothing:antialiased;
+
+}
